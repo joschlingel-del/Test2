@@ -1,0 +1,194 @@
+Perfekt, dann machen wir das **jetzt einmal glasklar, Schritt-für-Schritt**, so wie eine **echte Aufgabenstellung**.
+Das kannst du dir **1:1 speichern oder ausdrucken**.
+
+---
+
+# 🌦️ Projekt: Wetter-App mit API (2 Phasen)
+
+---
+
+## 🔹 **PHASE 1 – Wetter-App (alleine, zum Lernen & Testen)**
+
+### 🎯 Ziel von Phase 1
+
+Du erstellst eine **eigenständig lauffähige Konsolen-Wetter-App**, um:
+
+* APIs zu verstehen
+* JSON zu lesen
+* mit Live-Daten zu arbeiten
+* Fehler abzufangen
+
+👉 **Login, Accounts, JSON-User spielen hier KEINE Rolle**
+
+---
+
+### 📌 **Anforderungen Phase 1**
+
+#### 1️⃣ Allgemein
+
+* Programmiersprache: Python
+* Datei: `weather_app.py`
+* Nutzung einer **echten Wetter-API** (Live-Daten)
+* Das Programm muss **alleine startbar** sein
+
+---
+
+#### 2️⃣ Menü (nur für Phase 1 erlaubt!)
+
+Beim Start soll ein kleines Test-Menü erscheinen:
+
+```
+--- Wetter App ---
+1. Wetter anzeigen
+0. Beenden
+```
+
+➡️ Dieses Menü ist **NUR** zum Testen
+➡️ Es wird in Phase 2 wieder entfernt
+
+---
+
+#### 3️⃣ Wetter-Funktionalität
+
+Das Programm soll:
+
+* eine Stadt vom Nutzer abfragen
+* die Wetter-API ansprechen
+* folgende Daten anzeigen:
+
+  * Temperatur (°C)
+  * Wetterbeschreibung
+  * Luftfeuchtigkeit
+
+---
+
+#### 4️⃣ Technische Anforderungen
+
+Du musst verwenden:
+
+* `requests`
+* `json`
+* eigene Funktionen
+
+Empfohlene Funktionsaufteilung:
+
+* Funktion für API-Abfrage
+* Funktion für Datenverarbeitung
+* Funktion für Ausgabe
+
+---
+
+#### 5️⃣ Fehlerbehandlung (Pflicht)
+
+Das Programm muss reagieren auf:
+
+* ungültige Stadt
+* falschen API-Key
+* keine Internetverbindung
+
+➡️ **Kein Absturz erlaubt**
+
+---
+
+#### 6️⃣ Testbarkeit
+
+Am Ende von `weather_app.py` muss stehen:
+
+```python
+if __name__ == "__main__":
+    # Start des Testmenüs
+```
+
+---
+
+### ✅ Phase 1 ist abgeschlossen, wenn:
+
+* Wetterdaten korrekt angezeigt werden
+* falsche Städte abgefangen werden
+* das Programm alleine funktioniert
+
+---
+
+---
+
+## 🔹 **PHASE 2 – Umbau & Verbindung (sauber & modular)**
+
+### 🎯 Ziel von Phase 2
+
+Die Wetter-App wird von einem **Programm** zu einem **Modul** umgebaut
+und später mit deinem **Account-System** verbunden.
+
+---
+
+### 📌 **Aufgaben Phase 2**
+
+#### 1️⃣ Menü entfernen
+
+* Das Test-Menü wird gelöscht
+* Keine `input()` mehr in weather_app.py
+
+---
+
+#### 2️⃣ Wetter-Modul umbauen
+
+`weather_app.py` darf danach nur noch:
+
+* Funktionen enthalten
+* Parameter nutzen
+* Daten zurückgeben
+
+❌ kein `print()` für Steuerung
+❌ kein `while True`
+
+---
+
+#### 3️⃣ Verbindung vorbereiten
+
+Ein neues `main.py`:
+
+* kümmert sich um Login
+* ruft Wetter-Funktionen auf
+* steuert den Ablauf
+
+---
+
+#### 4️⃣ Logik-Trennung (wichtig!)
+
+* Login weiß nichts vom Wetter
+* Wetter weiß nichts vom Login
+* main.py verbindet beide
+
+---
+
+### ✅ Phase 2 ist abgeschlossen, wenn:
+
+* Wetter-App importiert werden kann
+* Login entscheidet, ob Wetter benutzt wird
+* alles sauber getrennt ist
+
+---
+
+## 🧠 Wichtiger Merksatz
+
+> **Phase 1 = Lernen & Testen**
+> **Phase 2 = Aufräumen & Struktur**
+
+Beides ist notwendig.
+
+---
+
+## 🚀 Nächster Schritt (jetzt)
+
+👉 **Phase 1 starten**
+
+* `weather_app.py` anlegen
+* API auswählen
+* erste API-Abfrage bauen
+
+Wenn du willst:
+
+* schick mir deinen Phase-1-Code
+* ich checke ihn
+* **dann gehen wir gemeinsam zu Phase 2**
+
+Sag Bescheid, wenn du losgelegt hast 💪

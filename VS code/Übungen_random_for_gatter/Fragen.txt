@@ -1,0 +1,44 @@
+Fragen:
+1Was macht eine CPU hauptsächlich?
+A) Sie speichert Dateien
+B) Sie verarbeitet Befehle
+C) Sie zeigt Bilder an
+D) Sie verbindet sich mit dem Internet
+→ Richtig: B
+
+2Welche Zahl gehört zum Binärsystem?
+A) 3
+B) 7
+C) 0
+D) 9
+→ Richtig: C
+
+3Was ist die Sonne aus astronomischer Sicht?
+A) Ein Planet
+B) Ein Komet
+C) Ein Stern
+D) Ein Mond
+→ Richtig: C
+
+4Welche Programmiersprache wird oft für Web-Entwicklung genutzt?
+A) Python
+B) JavaScript
+C) Windows
+D) Linux
+→ Richtig: B
+
+5Welcher Planet ist der Sonne am nächsten?
+A) Venus
+B) Erde
+C) Mars
+D) Merkur
+→ Richtig: D
+
+
+Grundidee:
+- Nutzer drückt auf Quiz starten oder Beenden
+- Beenden-->Beendet und gibt die End Punktzal zurück
+- Quiz starten-->startet das quiz
+	- 1 Frage wird angezeigt
+		-wenn richtig dann print("Richtig")/plus punkte anzeigen
+		-wenn falsch dann alle fragen neu beantworten müssen und punkte löschen.
